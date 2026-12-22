@@ -1,4 +1,4 @@
-# OpenRSI × SGLang-Omni：将递归自我改进扩展到 AI 基础设施
+# OpenRSI × SGLang：将递归自我改进扩展到 AI 基础设施
 
 [Zhuofeng Li](https://zhuofeng-li.github.io/)\*, [Aaron Tian](https://github.com/db-ol)\*, [Yichen Feng](https://yichenfeng.me/), [Wenhao Chai](https://wenhaochai.com/), [Xinyang Han](https://davidhanx.github.io/), [Cara Li](https://caralinotes.com/), [Shujia Liang](https://vincentcaptain.github.io/), [Yuetai Li](https://yuetl9.github.io/), [Chenyang Zhao](https://github.com/zhaochenyang20)\*
 

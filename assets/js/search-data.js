@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-openrsi-sglang-omni-scaling-rsi-for-ai-infra",
+        },{id: "post-openrsi-sglang-scaling-rsi-for-ai-infra",
         
-          title: "OpenRSI × SGLang-Omni: Scaling RSI for AI Infra",
+          title: "OpenRSI × SGLang: Scaling RSI for AI Infra",
         
         description: "Agents ran a continuous, verifier-checked performance-optimization loop on SGLang-Omni: fourteen merged PRs across eight omni models.",
         section: "Posts",
@@ -87,8 +87,8 @@ ninja.data = [{
           section: "News",},{id: "news-dci-is-accepted-to-neurips-2026-as-a-spotlight",
           title: 'DCI is accepted to NeurIPS 2026 as a Spotlight 🎉!',
           description: "",
-          section: "News",},{id: "news-new-technical-report-openrsi-sglang-omni-scaling-rsi-for-ai-infra-14-merged-prs-across-8-omni-models-13-344-h200-throughput",
-          title: 'New technical report: OpenRSI × SGLang-Omni: Scaling RSI for AI Infra. 14 merged...',
+          section: "News",},{id: "news-published-openrsi-sglang-scaling-rsi-for-ai-infra-with-sglang-maintainers-non-streaming-throughput-on-h200-rose-by-13-344-across-the-eight-models-tested",
+          title: 'Published OpenRSI × SGLang: Scaling RSI for AI Infra with SGLang maintainers. Non-streaming...',
           description: "",
           section: "News",},{id: "news-happy-to-give-a-talk-on-scaling-rsi-for-ai-infra-at-the-sglang-summit-slides",
           title: 'Happy to give a talk on Scaling RSI for AI Infra at the...',
