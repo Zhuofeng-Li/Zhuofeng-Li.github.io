@@ -116,10 +116,57 @@ a {
   line-height: 1.15;
 }
 
-.hero-tagline {
-  font-size: 1.1rem;
-  color: var(--global-text-color-light);
+.home .hero-tagline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.3em;
+  font-size: clamp(1.25rem, 3.3vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
   margin-bottom: 0.75rem;
+}
+
+.hero-focus {
+  font-weight: 700;
+  color: var(--global-theme-color);
+
+  @supports (background-clip: text) {
+    background-image: linear-gradient(105deg, var(--global-theme-color), #7041cb);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    html[data-theme="dark"] & {
+      background-image: linear-gradient(105deg, var(--global-theme-color), #be9bff);
+    }
+  }
+}
+
+@media (forced-colors: active), print {
+  .hero-focus {
+    background: none;
+    color: inherit;
+  }
+}
+
+.hero-at {
+  color: var(--global-text-color-light);
+  font-weight: 400;
+}
+
+.hero-org,
+.home .hero-org a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  color: var(--global-text-color);
+}
+
+.hero-org img {
+  width: 1.05em;
+  height: 1.05em;
 }
 
 .hero-affil {
@@ -191,6 +238,10 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
+
+  @media (max-width: 899px) {
+    max-width: 25rem;
+  }
 }
 
 .home a.hero-btn {
@@ -218,10 +269,10 @@ a {
   &.hero-btn-primary {
     background: var(--global-theme-color);
     border-color: var(--global-theme-color);
-    color: #fff;
+    color: var(--global-bg-color);
 
     &:hover {
-      color: #fff;
+      color: var(--global-bg-color);
       filter: brightness(1.08);
     }
   }
@@ -948,6 +999,10 @@ footer.sticky-bottom {
     gap: 1.25rem;
   }
 
+  .home .hero-tagline {
+    font-size: clamp(1rem, 5vw, 1.4rem);
+  }
+
   .hero-photo {
     flex-basis: auto;
 
@@ -959,6 +1014,19 @@ footer.sticky-bottom {
 
   .hero-name {
     font-size: 2.1rem;
+  }
+
+  @media (max-width: 389px) {
+    .home a.hero-btn {
+      font-size: 0.83rem;
+      padding-inline: 0.4rem;
+      gap: 0.25rem;
+    }
+
+    .hero-affil li,
+    .job-status {
+      font-size: 0.89rem;
+    }
   }
 
   .news-item,

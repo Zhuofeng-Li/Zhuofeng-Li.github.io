@@ -1,23 +1,22 @@
 ---
 ---
 @misc{li2026openrsisglangomni,
-  title={OpenRSI × SGLang-Omni: Scaling RSI for AI Infra},
+  title={OpenRSI × SGLang: Scaling RSI for AI Infra},
   author={Zhuofeng Li* and Aaron Tian* and Yichen Feng and Wenhao Chai and Xinyang Han and Cara Li and Shujia Liang and Yuetai Li and Chenyang Zhao*},
   month = Nov,
   year = {2026},
   abbr={Tech Report},
   additional_info={Technical report (blog)},
-  abstract={OpenRSI applies a continuous, independently verified performance-optimization loop to real-world AI infrastructure. In collaboration with the SGLang-Omni team, the work produced fourteen merged PRs across eight omni models. Agents search for runtime improvements while people define tasks, design systems, and review changes. The report includes H100 and H200 measurements, deployment settings, quality checks, and attribution caveats for overlapping upstream changes.},
+  abstract={OpenRSI and SGLang maintainers designed tasks for AI agents to optimize model serving. Our November 2026 report covers 14 merged PRs across eight omni models. Non-streaming throughput on H200 increased for all eight models. Ming3-TTS rose from 7.15 to 31.78 requests per second (4.44×). This before-and-after comparison includes 28 other upstream PRs and a sampling bug fix, so the full gain cannot be attributed to OpenRSI alone.},
   blog={https://index.openrsi.foundation/blog/2026/openrsi-sglang-omni/},
   url={https://index.openrsi.foundation/blog/2026/openrsi-sglang-omni/},
   code={https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench},
   slides={https://docs.google.com/presentation/d/1ODcBjqT9sl0NRa7SdtV4rwULmMZI71xx/edit},
   preview={openrsi-sglang-omni.png},
-  preview_alt={OpenRSI × SGLang-Omni: 14 merged PRs across 8 omni models, with 13–344% higher H200 throughput},
-  preview_wide={true},
+  preview_alt={OpenRSI × SGLang results from November 2026 showing H200 throughput gains across eight omni models},
   selected = true,
-  highlight={14 merged PRs · 8 omni models · +13–344% H200 throughput},
-  highlight_url={https://github.com/OpenRSI-Foundation/OpenRSI-Index/tree/main/rsi-tasks/SGNOMI},
+  highlight={21 merged PRs · +13–344% H200 throughput},
+  highlight_url={https://github.com/search?q=org%3Asgl-project+is%3Apr+is%3Amerged+author%3AZhuofeng-Li+author%3Asimonucl+merged%3A2026-10-01..2026-12-22&type=pullrequests},
   bibtex_show={true}
 }
 

@@ -199,7 +199,7 @@
       {% include hook/bib.liquid %}
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
-    {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {% capture periodical %}{{ entrytype | strip }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
     </div>
@@ -214,7 +214,10 @@
         <a class="pub-highlight pub-highlight-link" href="{{ entry.highlight_url }}">
           <i class="fa-brands fa-github" aria-hidden="true"></i>
           {% for metric in highlight_metrics %}
-            <span class="pub-highlight-metric">{{ metric }}{% unless forloop.last %} ·{% endunless %}</span>
+            <span class="pub-highlight-metric">
+              {{- metric -}}
+              {%- unless forloop.last %} ·{% endunless -%}
+            </span>
           {% endfor %}
         </a>
       {% else %}
@@ -414,7 +417,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 

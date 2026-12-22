@@ -21,7 +21,21 @@ layout: default
         {{ site.last_name }}
       </h1>
       {% if page.tagline %}
-        <p class="hero-tagline">{{ page.tagline }}</p>
+        {% assign primary = page.affiliations.first %}
+        <p class="hero-tagline">
+          <span class="hero-focus">{{ page.tagline }}</span>
+          {% if primary %}
+            <span class="hero-org">
+              <span class="hero-at">@</span>
+              <a href="{{ primary.url }}">
+                {% if primary.logo %}
+                  <img src="{{ primary.logo | prepend: '/assets/img/logos/' | relative_url }}" width="24" height="24" alt="">
+                {% endif %}
+                {{ primary.name }}
+              </a>
+            </span>
+          {% endif %}
+        </p>
       {% endif %}
       {% if page.affiliations %}
         <ul class="hero-affil">
