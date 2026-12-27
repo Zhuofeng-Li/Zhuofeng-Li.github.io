@@ -1,1 +1,101 @@
-{"basics":{"name":"Zhuofeng Li","label":"CS PhD Student","image":"","email":"zhuofengli12345@gmail.com","github":"https://github.com/Zhuofeng-Li","linkedin":"https://www.linkedin.com/in/zhuofeng-li-6a528626a/","twitter":"https://x.com/zhuofengli96475","summary":"LLM researcher, interested in large language model, multimodalities and their evaluation.","location":{"address":"Texas A&M University","postalCode":"77843","city":"College Station","countryCode":"US","region":"Texas"},"profiles":[{"network":"Twitter","username":"zhuofengli96475","url":"https://x.com/zhuofengli96475"}]},"education":[{"institution":"Texas A&M University, College Station, Texas","url":"https://www.tamu.edu/","area":"Computer Science","studyType":"PhD","startDate":"2025-09-01","endDate":"2030-06-01","score":"","courses":[]}],"work":[{"name":"Stanford University","position":"Research Assistant","url":"https://www.stanford.edu/","startDate":"2025-06-01","endDate":"present","summary":"Department of Computer Science, Zou's Group, Choi's lab. Advisor: Prof. James Zou and Prof. Yejin Choi","highlights":["Agentic Scientific LLM Post-training"]},{"name":"University of Waterloo","position":"Research Assistant","url":"https://uwaterloo.ca/","startDate":"2025-02-01","endDate":"present","summary":"Department of Computer Science, TIGER-AI-Lab. Advisor: Prof. Wenhu Chen","highlights":["Agentic Tool-Use LLMs through RL","Propose a novel agentic async tool-use RL training framework","Achieve strong performance across diverse benchmarks, including math and search tasks","Open-source tool-agent training framework Verl-Tool (500+ stars now) and submit work to ICLR 2026"]},{"name":"Kuaishou","position":"Machine Learning Researcher","url":"https://www.kuaishou.com/","startDate":"2024-10-01","endDate":"2025-02-01","summary":"Haidian District, Beijing","highlights":["Generative Personalized Re-ranking Recommendation","Develop an end-to-end generative training framework for re-ranking recommendations powered by LLM, enhancing Recommendation System generalization and personalization","Deliver significant online gains on Kuaishou (300 M+ DAUs) and recognized as an excellent LR (launch review)","Accepted by CIKM 2025"]},{"name":"Emory University","position":"Research Assistant","url":"https://www.emory.edu/","startDate":"2024-03-01","endDate":"2024-10-01","summary":"Department of Computer Science. Advisor: Prof. Liang Zhao","highlights":["LLMs for Textual Graph Mining","Propose a novel framework for link prediction on textual-edge graphs by jointly leveraging graph topology and semantic information. The method integrates coherent document composition and LLM-enhanced self-supervised training to equip GNNs with language understanding","Conduct extensive experiments on four real-world datasets, demonstrating that our method boosts the performance of general GNNs and achieves competitive results compared to edge-aware GNNs","Accepted by NeurIPS 2024"]}]}
+{
+  "basics": {
+    "name": "Zhuofeng Li",
+    "label": "Google DeepMind Student Researcher and CS Ph.D. Student",
+    "image": "",
+    "email": "zhuofengli12345@gmail.com",
+    "github": "https://github.com/Zhuofeng-Li",
+    "linkedin": "https://www.linkedin.com/in/zhuofeng-li-6a528626a/",
+    "twitter": "https://x.com/zhuofengli96475",
+    "summary": "Research interests include recursive self-improvement, self-evolving agentic systems, agentic reinforcement learning, and LLM post-training.",
+    "location": {
+      "address": "Texas A&M University",
+      "postalCode": "77843",
+      "city": "College Station",
+      "countryCode": "US",
+      "region": "Texas"
+    },
+    "profiles": [
+      {
+        "network": "Twitter",
+        "username": "zhuofengli96475",
+        "url": "https://x.com/zhuofengli96475"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Texas A&M University, College Station, Texas",
+      "url": "https://www.tamu.edu/",
+      "area": "Computer Science",
+      "studyType": "PhD",
+      "startDate": "2025-09-01",
+      "courses": ["Advisor: Prof. Yu Zhang"]
+    },
+    {
+      "institution": "Stanford University",
+      "url": "https://www.stanford.edu/",
+      "studyType": "Visiting Student",
+      "startDate": "2025-06",
+      "endDate": "2025-12",
+      "courses": ["Advisors: Prof. Yejin Choi and Prof. James Zou", "AgentFlow (ICLR 2026 Oral)"]
+    },
+    {
+      "institution": "University of Waterloo",
+      "url": "https://uwaterloo.ca/",
+      "studyType": "Visiting Student",
+      "startDate": "2025-01",
+      "endDate": "2025-06",
+      "courses": ["Advisor: Prof. Wenhu Chen", "VerlTool (ICLR 2026 SPOT Best Paper)"]
+    }
+  ],
+  "work": [
+    {
+      "name": "Google DeepMind",
+      "position": "Student Researcher",
+      "url": "https://deepmind.google/",
+      "startDate": "2026-09",
+      "summary": "Gemini RSI Core",
+      "highlights": [
+        "RSI data and evaluation across pre-training, post-training, robotics, and AI infrastructure.",
+        "Post-training for computer-use agents, model souping for RSI, and agent personalization through memory and harness design."
+      ]
+    },
+    {
+      "name": "Amazon",
+      "position": "Applied Scientist Intern",
+      "url": "https://www.amazon.science/",
+      "startDate": "2026-05",
+      "endDate": "2026-08",
+      "highlights": ["Post-trained search, coding, and terminal agents with large-scale distributed reinforcement learning."]
+    },
+    {
+      "name": "Kuaishou",
+      "position": "Machine Learning Researcher",
+      "url": "https://www.kuaishou.com/",
+      "startDate": "2024-10-01",
+      "endDate": "2025-02-01",
+      "summary": "Haidian District, Beijing",
+      "highlights": [
+        "Generative Personalized Re-ranking Recommendation",
+        "Develop an end-to-end generative training framework for re-ranking recommendations powered by LLM, enhancing Recommendation System generalization and personalization",
+        "Deliver significant online gains on Kuaishou (300 M+ DAUs) and recognized as an excellent LR (launch review)",
+        "Accepted by CIKM 2025"
+      ]
+    },
+    {
+      "name": "Emory University",
+      "position": "Research Assistant",
+      "url": "https://www.emory.edu/",
+      "startDate": "2024-03-01",
+      "endDate": "2024-10-01",
+      "summary": "Department of Computer Science. Advisor: Prof. Liang Zhao",
+      "highlights": [
+        "LLMs for Textual Graph Mining",
+        "Propose a novel framework for link prediction on textual-edge graphs by jointly leveraging graph topology and semantic information. The method integrates coherent document composition and LLM-enhanced self-supervised training to equip GNNs with language understanding",
+        "Conduct extensive experiments on four real-world datasets, demonstrating that our method boosts the performance of general GNNs and achieves competitive results compared to edge-aware GNNs",
+        "Accepted by NeurIPS 2024"
+      ]
+    }
+  ]
+}
