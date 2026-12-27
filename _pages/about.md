@@ -13,7 +13,7 @@ affiliations:
     logo: inst/google-deepmind.svg
   - name: Stanford University
     url: https://www.stanford.edu/
-    role: Visiting Student
+    role: Visiting Student, 2025
   - name: Texas A&M University
     url: https://www.tamu.edu/
     role: CS Ph.D. Student
@@ -30,15 +30,15 @@ stats:
     label: "AgentFlow · top 1.1%"
     url: https://agentflow.stanford.edu/
   - value: "NeurIPS '26 Spotlight"
-    label: "DCI · #1 HF Paper of the Day"
+    label: "DCI · top 1.3%"
     url: https://arxiv.org/abs/2605.05242
   - value: "2 Best Paper"
     label: "ICLR '26 SPOT · NeurIPS '25 (runner-up)"
   - value: "5K+ ⭐"
     label: "GitHub stars on my projects"
     url: https://github.com/Zhuofeng-Li
-  - value: "NVIDIA · Meta"
-    label: "Nemotron & MSL adopted our work"
+  - value: "NVIDIA · Amazon · Meta"
+    label: "Nemotron, Rufus & MSL adopted our work"
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -49,7 +49,7 @@ announcements:
 
 honors:
   - year: 2026
-    text: NeurIPS 2026 Spotlight — DCI (#1 Paper of the Day on Hugging Face)
+    text: NeurIPS 2026 Spotlight (top 1.3%) — DCI
   - year: 2026
     text: ICLR 2026 Oral (top 1.1%) — AgentFlow
   - year: 2026
@@ -60,11 +60,11 @@ honors:
     text: TMLR J2C Certification — StructEval
 ---
 
-I am a **Student Researcher at [Google DeepMind](https://deepmind.google/)** and a Ph.D. student in Computer Science at [Texas A&M University](https://www.tamu.edu/), advised by Prof. [Yu Zhang](https://yuzhimanhua.github.io/). Previously, I was a visiting student at [Stanford University](https://www.stanford.edu/) working with Prof. [Yejin Choi](https://yejinc.github.io/) and Prof. [James Zou](https://www.james-zou.com/), and a research intern at [TIGER-Lab](https://github.com/TIGER-AI-Lab) (University of Waterloo) with Prof. [Wenhu Chen](https://wenhuchen.github.io/).
+I am a **Student Researcher at [Google DeepMind](https://deepmind.google/)** and a Ph.D. student in Computer Science at [Texas A&M University](https://www.tamu.edu/), advised by Prof. [Yu Zhang](https://yuzhimanhua.github.io/). I previously worked at Amazon as an Applied Scientist Intern. I was a visiting student at [Stanford University](https://www.stanford.edu/), advised by Prof. [Yejin Choi](https://yejinc.github.io/) and Prof. [James Zou](https://www.james-zou.com/), and at the [University of Waterloo](https://uwaterloo.ca/), advised by Prof. [Wenhu Chen](https://wenhuchen.github.io/).
 
-I work on **recursive self-improvement (RSI)**, building AI agents that optimize their training and inference:
+I work on **recursive self-improvement (RSI)**, self-evolving agentic systems, agentic reinforcement learning, and LLM post-training.
 
-- **Recursive self-improvement.** Tech Lead of [OpenRSI Index](https://index.openrsi.foundation/), an open benchmark for AI research agents that improve foundation models.
+- **Recursive self-improvement.** Tech Lead of [OpenRSI Index](https://index.openrsi.foundation/), an open benchmark for AI research agents. Our work spans foundation model development, AI infrastructure, robotics, and science.
 - **Agentic RL and training infrastructure.** [AgentFlow](https://agentflow.stanford.edu/) (ICLR 2026 Oral, 2K+ ⭐) and [VerlTool](https://github.com/TIGER-AI-Lab/verl-tool) (ICLR 2026 SPOT Best Paper, 1K+ ⭐).
-- **Agentic data pipelines and harnesses.** [OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) (adopted by [NVIDIA Nemotron](https://research.nvidia.com/labs/nemotron/projects/), 1.2K+ ⭐) and [DCI](https://arxiv.org/abs/2605.05242) (NeurIPS 2026 Spotlight, 400+ ⭐).
+- **Agentic data pipelines and harnesses.** [OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) (adopted by [NVIDIA Nemotron](https://research.nvidia.com/labs/nemotron/projects/) and Amazon Rufus, 1.2K+ ⭐) and [DCI](https://arxiv.org/abs/2605.05242) (NeurIPS 2026 Spotlight, 400+ ⭐).
 - **Evaluation of agents and models.** [ClawBench](https://arxiv.org/abs/2604.08523) (adopted by Meta Superintelligence Labs), [StructEval](https://tiger-ai-lab.github.io/StructEval/), [ImagenWorld](https://tiger-ai-lab.github.io/ImagenWorld/).

@@ -1,13 +1,13 @@
 {
   "basics": {
     "name": "Zhuofeng Li",
-    "label": "CS PhD Student",
+    "label": "Google DeepMind Student Researcher and CS Ph.D. Student",
     "image": "",
     "email": "zhuofengli12345@gmail.com",
     "github": "https://github.com/Zhuofeng-Li",
     "linkedin": "https://www.linkedin.com/in/zhuofeng-li-6a528626a/",
     "twitter": "https://x.com/zhuofengli96475",
-    "summary": "LLM researcher, interested in large language model, multimodalities and their evaluation.",
+    "summary": "Research interests include recursive self-improvement, self-evolving agentic systems, agentic reinforcement learning, and LLM post-training.",
     "location": {
       "address": "Texas A&M University",
       "postalCode": "77843",
@@ -30,34 +30,44 @@
       "area": "Computer Science",
       "studyType": "PhD",
       "startDate": "2025-09-01",
-      "endDate": "2030-06-01",
-      "score": "",
-      "courses": []
+      "courses": ["Advisor: Prof. Yu Zhang"]
+    },
+    {
+      "institution": "Stanford University",
+      "url": "https://www.stanford.edu/",
+      "studyType": "Visiting Student",
+      "startDate": "2025-06",
+      "endDate": "2025-12",
+      "courses": ["Advisors: Prof. Yejin Choi and Prof. James Zou", "AgentFlow (ICLR 2026 Oral)"]
+    },
+    {
+      "institution": "University of Waterloo",
+      "url": "https://uwaterloo.ca/",
+      "studyType": "Visiting Student",
+      "startDate": "2025-01",
+      "endDate": "2025-06",
+      "courses": ["Advisor: Prof. Wenhu Chen", "VerlTool (ICLR 2026 SPOT Best Paper)"]
     }
   ],
   "work": [
     {
-      "name": "Stanford University",
-      "position": "Research Assistant",
-      "url": "https://www.stanford.edu/",
-      "startDate": "2025-06-01",
-      "endDate": "present",
-      "summary": "Department of Computer Science, Zou's Group, Choi's lab. Advisor: Prof. James Zou and Prof. Yejin Choi",
-      "highlights": ["Agentic Scientific LLM Post-training"]
+      "name": "Google DeepMind",
+      "position": "Student Researcher",
+      "url": "https://deepmind.google/",
+      "startDate": "2026-09",
+      "summary": "Gemini RSI Core",
+      "highlights": [
+        "RSI data and evaluation across pre-training, post-training, robotics, and AI infrastructure.",
+        "Post-training for computer-use agents, model souping for RSI, and agent personalization through memory and harness design."
+      ]
     },
     {
-      "name": "University of Waterloo",
-      "position": "Research Assistant",
-      "url": "https://uwaterloo.ca/",
-      "startDate": "2025-02-01",
-      "endDate": "present",
-      "summary": "Department of Computer Science, TIGER-AI-Lab. Advisor: Prof. Wenhu Chen",
-      "highlights": [
-        "Agentic Tool-Use LLMs through RL",
-        "Propose a novel agentic async tool-use RL training framework",
-        "Achieve strong performance across diverse benchmarks, including math and search tasks",
-        "Open-source tool-agent training framework Verl-Tool (500+ stars now) and submit work to ICLR 2026"
-      ]
+      "name": "Amazon",
+      "position": "Applied Scientist Intern",
+      "url": "https://www.amazon.science/",
+      "startDate": "2026-05",
+      "endDate": "2026-08",
+      "highlights": ["Post-trained search, coding, and terminal agents with large-scale distributed reinforcement learning."]
     },
     {
       "name": "Kuaishou",

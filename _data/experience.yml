@@ -9,9 +9,18 @@ experience:
     logo: deepmind.png
     short: GDM
     role: Student Researcher
+    team: Gemini RSI Core
     date: Sep 2026 – Present
     current: true
-    desc: Large-scale post-training and recursive self-improvement for LLM agents.
+    desc: Work on RSI data and evaluation across model training, robotics, and AI infrastructure, and on post-training through reinforcement learning, model souping, and agent personalization.
+
+  - org: Amazon
+    url: https://www.amazon.science/
+    logo: inst/amazon.svg
+    short: A
+    role: Applied Scientist Intern
+    date: May 2026 – Aug 2026
+    desc: Post-trained search, coding, and terminal agents with large-scale distributed reinforcement learning.
 
   - org: Stanford University
     url: https://www.stanford.edu/
@@ -22,11 +31,11 @@ experience:
     date: Jun 2025 – Dec 2025
     desc: Led <a href="https://agentflow.stanford.edu/">AgentFlow</a> (ICLR 2026 Oral) with Prof. James Zou and Prof. Yejin Choi.
 
-  - org: University of Waterloo & Sea AI Lab
-    url: https://github.com/TIGER-AI-Lab
+  - org: University of Waterloo
+    url: https://uwaterloo.ca/
     logo: waterloo.png
     short: UW
-    role: Research Intern
+    role: Visiting Student
     team: TIGER-Lab
-    date: Jan 2025 – Aug 2025
+    date: Jan 2025 – Jun 2025
     desc: Co-led <a href="https://github.com/TIGER-AI-Lab/verl-tool">VerlTool</a>, an async agentic RL framework, with Prof. Wenhu Chen.
