@@ -96,7 +96,7 @@ layout: default
   {% if page.announcements and page.announcements.enabled %}
     <section class="home-section" id="news">
       <h2 class="section-title">News</h2>
-      {% assign news = site.news | reverse %}
+      {% assign news = site.news | where_exp: 'item', 'item.hide_on_homepage != true' | reverse %}
       {% assign news_shown = page.announcements.limit | default: 6 %}
       <ul class="news-list">
         {% for item in news %}
